@@ -1,0 +1,5 @@
+{
+  "name": "Galactic Defender",
+  "description": "A retro-style arcade space shooter. Defend the galaxy from incoming alien waves. Survival mode with high scores.",
+  "requestFramePermissions": []
+}
